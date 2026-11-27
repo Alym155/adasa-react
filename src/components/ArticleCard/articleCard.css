@@ -1,0 +1,95 @@
+.article-card {
+  background-color: #161616;
+  border: 1px solid #262626;
+  transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.article-card:hover {
+  border-color: rgba(var(--hero-color-rgb), 0.4);
+  transform: translateY(-4px);
+}
+
+.article-card-img-wrap {
+  height: 210px;
+}
+
+.article-card-img {
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.article-card:hover .article-card-img {
+  transform: scale(1.06);
+}
+
+.article-card-category {
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  background-color: rgba(10, 10, 10, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(4px);
+}
+
+.article-card-meta {
+  color: #8a8a8a;
+  font-size: 13px;
+}
+
+.article-card-dot {
+  width: 4px;
+  height: 4px;
+  background-color: #555;
+}
+
+.article-card-title {
+  font-size: 19px;
+  line-height: 1.6;
+  letter-spacing: 0;
+  margin-top: 0;
+  transition: color 0.3s ease;
+}
+
+.article-card:hover .article-card-title {
+  color: var(--hero-color) !important;
+}
+
+.article-card-excerpt {
+  color: #a3a3a3;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.article-card-footer {
+  border-top: 1px solid #262626;
+}
+
+.article-card-avatar {
+  object-fit: cover;
+}
+
+.article-card-author {
+  font-size: 14px;
+}
+
+.article-card-role {
+  color: #8a8a8a;
+  font-size: 12px;
+}
+
+.article-card-arrow {
+  width: 34px;
+  height: 34px;
+  color: var(--hero-color);
+  font-size: 12px;
+  text-decoration: none;
+  background-color: rgba(var(--hero-color-rgb), 0.12);
+  border: 1px solid rgba(var(--hero-color-rgb), 0.35);
+  transition: all 0.3s ease;
+}
+
+.article-card:hover .article-card-arrow {
+  color: #fff;
+  background-color: var(--hero-color);
+  border-color: var(--hero-color);
+}

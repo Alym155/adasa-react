@@ -1,0 +1,90 @@
+.featured-card {
+  background-color: #161616;
+  border: 1px solid #262626;
+  transition: border-color 0.3s ease;
+}
+
+.featured-card:hover {
+  border-color: rgba(var(--hero-color-rgb), 0.4);
+}
+
+.featured-card-img-wrap {
+  min-height: 260px;
+}
+
+.featured-card-img {
+  object-fit: cover;
+  position: absolute;
+  inset: 0;
+  transition: transform 0.6s ease;
+}
+
+.featured-card:hover .featured-card-img {
+  transform: scale(1.05);
+}
+
+.featured-card-star {
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  background-color: var(--hero-color);
+  z-index: 1;
+}
+
+.featured-card-star i {
+  color: #fff;
+  font-size: 11px;
+}
+
+.featured-card-category {
+  color: var(--hero-color);
+  font-size: 13px;
+  font-weight: 600;
+  background-color: rgba(var(--hero-color-rgb), 0.1);
+  border: 1px solid rgba(var(--hero-color-rgb), 0.3);
+}
+
+.featured-card-meta {
+  color: #8a8a8a;
+  font-size: 13px;
+}
+
+.featured-card-title {
+  font-size: clamp(1.4rem, 2.6vw, 2rem);
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+
+.featured-card-excerpt {
+  color: #a3a3a3;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.featured-card-avatar {
+  object-fit: cover;
+  border: 2px solid #2a2a2a;
+}
+
+.featured-card-avatar-dot {
+  width: 12px;
+  height: 12px;
+  background-color: var(--hero-color);
+  border: 2px solid #161616;
+}
+
+.featured-card-author {
+  font-size: 15px;
+}
+
+.featured-card-link {
+  color: var(--hero-color);
+  font-size: 15px;
+  text-decoration: none;
+  transition: gap 0.3s ease;
+}
+
+.featured-card-link:hover {
+  color: var(--hero-color);
+  gap: 12px !important;
+}
